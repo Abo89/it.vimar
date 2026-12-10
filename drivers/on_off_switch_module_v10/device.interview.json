@@ -1,4 +1,4 @@
-
+{
   "ids": {
     "modelId": "On_Off_Switch_Module_v1.0",
     "manufacturerName": "Vimar"
@@ -338,4 +338,4 @@
       }
     }
   }
-
+}
